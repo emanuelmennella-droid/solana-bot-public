@@ -4,7 +4,7 @@ This is the public, security-safe repository for our Solana Telegram bot project
 It is intentionally **open-core documentation only**: architecture, policies, API contracts, and operational standards.
 
 ## Start the Bot
-Bot link: [https://t.me/<BOT_USERNAME>](https://t.me/<BOT_USERNAME>)
+Bot link: [https://t.me/solanascanning_bot](https://t.me/solanascanning_bot)
 
 ## What This Project Offers
 - Signal infrastructure on Solana (high-level documentation only)
@@ -37,3 +37,4 @@ Those components are private by design.
 
 ## License
 Apache-2.0. See [LICENSE](LICENSE).
+
