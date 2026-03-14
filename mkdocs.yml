@@ -1,0 +1,13 @@
+﻿site_name: Solana Bot Public Docs
+site_description: Public architecture, security, and API contract documentation
+repo_url: https://github.com/<ORG_OR_USER>/<REPO_NAME>
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Security Model: security-model.md
+  - Subscription & Payments: subscription-model.md
+  - API Contracts: api-contracts.md
+  - Roadmap: roadmap.md
+  - FAQ: faq.md
