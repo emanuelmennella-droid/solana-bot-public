@@ -3,18 +3,18 @@
 ## Plan
 - 79 USD/month
 
-## Payment Assets
-- USDC: fixed nominal amount (79 USDC)
-- SOL: dynamic amount from live quote (`79 / SOL_USD`)
+## Payment Assets (Solana Only)
+- USDC (official Solana mint): fixed nominal amount (79 USDC)
+- SOL (native): dynamic amount from live quote (`79 / SOL_USD`)
 
-## Wallet Linking
-- Users can link a wallet to their Telegram profile.
-- Linked wallet is used to improve payment matching and account-level checks.
-- This public repository never asks for private keys or seed phrases.
+## Wallet Session
+- Users connect a wallet through Telegram Mini App session flow.
+- Session metadata is used for payment matching and approval workflows.
+- This public repository never requests or stores private keys/seed phrases.
 
 ## Access Activation
-- Access is automatically activated after payment confirmation.
-- Access order: `OWNER` -> `MANUAL_FREE` -> `PREMIUM_ACTIVE` -> `DENY`.
+- Access is automatically activated after confirmed payment.
+- Access order: `OWNER -> MANUAL_FREE -> PREMIUM_ACTIVE -> DENY`.
 
 ## Free Access
 - Owner and manually authorized users can use the bot for free.

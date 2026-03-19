@@ -1,52 +1,51 @@
 ﻿# Solana Pump Intelligence Bot (Public Repository)
 
-This is the public, security-safe repository for our Solana Telegram bot project.
-It is intentionally **open-core documentation only**: architecture, policies, API contracts, and operational standards.
+Public open-core repository for the Solana Telegram product.
+
+This repo is intentionally **security-safe** and **documentation-first**:
+- product overview
+- architecture (high-level)
+- subscription and payment model
+- public API contracts (interface-level)
+- governance and contribution standards
+
+Core strategy and execution internals remain private by design.
 
 ## Start the Bot
-Bot link: [https://t.me/solanascanning_bot](https://t.me/solanascanning_bot)
+Use the bot here: [https://t.me/solanascanning_bot](https://t.me/solanascanning_bot)
 
-## What This Project Offers
-- Signal infrastructure on Solana (high-level documentation only)
-- Subscription access model
-- Wallet linking for account-level access and payment verification
-- Payment model:
-  - USDC
-  - SOL (SOL amount calculated in real time from the USD plan price)
-- User-facing auto trade controls (beta interface)
+## Product Overview
+- Solana signal delivery via Telegram
+- Multi-stream signal categories (sniper, prepump, standard)
+- Subscription access control
+- Wallet-based payment flow
+- User-facing auto-trade controls (approval-based model)
 
 ## Pricing
-- Initial plan: **79 USD/month**
-- Access is activated automatically after successful payment confirmation.
-- Owner and manually authorized users can use the bot for free.
+- Plan: **79 USD / month**
+- Accepted assets: **USDC (Solana)** or **SOL (Solana)**
+- SOL amount is quoted from live market price at checkout time
+- Access is activated automatically after successful on-chain verification
+- Owner and manually authorized users keep free access
 
-## Access and Billing (High Level)
-- Bot flow checks, in this order: owner/manual-free access, then active subscription.
-- Users without access can create a payment intent directly in bot.
-- Payment confirmation triggers automatic subscription activation.
+## Wallet and Checkout
+- Wallet connection is handled through a Telegram Mini App flow
+- Session-based wallet linking is used for payment and approval workflows
+- This public repository never stores or requests private keys/seed phrases
 
-## Wallet Linking
-- Users can link a Solana wallet to their Telegram account for payment matching and account-level features.
-- The public documentation does not expose private verification internals.
-- Private keys or seed phrases are never requested by this public repository.
+## Latest Public Update
+- Reliability hardening documented
+- Safer transaction fetch retry policy
+- Improved holder concentration fallback behavior
+- Funnel observability and reject telemetry
+- These updates improve operational visibility while keeping private trading logic closed.
 
-## Auto Buy/Sell (Beta, Private Execution)
-- Users can configure:
-  - minimum score
-  - maximum capital
-  - stop loss (%)
-  - take profit (%)
-  - on/off toggles for auto buy and auto sell
-- Execution and risk internals are private by design and are not published here.
-
-## Important Security Notice
-This public repository does **not** include:
-- Trading/scoring core logic
-- Risk and anti-abuse internals
-- Private infrastructure or credentials
-- Private payment verification implementation
-
-Those components are private by design.
+## What Is Private
+- scoring/trading core
+- strategy internals and thresholds
+- anti-abuse and anti-manipulation internals
+- payment anti-fraud internals
+- infrastructure credentials and production secrets
 
 ## Documentation
 - [Architecture](docs/architecture.md)

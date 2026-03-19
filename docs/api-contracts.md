@@ -13,6 +13,42 @@
 }
 ```
 
+## `POST /wallet/session/start`
+**Input**:
+```json
+{
+  "telegram_init_data": "...",
+  "nonce": "..."
+}
+```
+
+**Output**:
+```json
+{
+  "session_id": "ws_...",
+  "status": "PENDING_WALLET_CONFIRM"
+}
+```
+
+## `POST /wallet/session/confirm`
+**Input**:
+```json
+{
+  "session_id": "ws_...",
+  "wallet_address": "<solana_wallet>",
+  "chain": "solana:mainnet"
+}
+```
+
+**Output**:
+```json
+{
+  "session_id": "ws_...",
+  "status": "ACTIVE",
+  "wallet_address": "<solana_wallet>"
+}
+```
+
 ## `POST /payments/intent`
 **Input**:
 ```json
@@ -37,9 +73,24 @@
 }
 ```
 
-## `GET /payments/status`
-**Input**: `payment_intent_id`
+## `POST /payments/submit`
+**Input**:
+```json
+{
+  "payment_intent_id": "pi_...",
+  "tx_signature": "5abc..."
+}
+```
 
+**Output**:
+```json
+{
+  "payment_intent_id": "pi_...",
+  "status": "PENDING_CONFIRMATION"
+}
+```
+
+## `GET /payments/status/{payment_intent_id}`
 **Output**:
 ```json
 {
@@ -49,3 +100,7 @@
   "confirmed_at": "2026-03-14T10:12:56Z"
 }
 ```
+
+## Notes
+- Contracts are public interface references only.
+- Internal validation and anti-fraud logic are private by design.
