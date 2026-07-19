@@ -1,4 +1,4 @@
-﻿# Architecture (High-Level)
+# Architecture (High-Level)
 
 ## Public Layer
 - Product and operational documentation

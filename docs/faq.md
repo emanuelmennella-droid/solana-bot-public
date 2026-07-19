@@ -1,4 +1,4 @@
-﻿# FAQ
+# FAQ
 
 ## Why is the core logic not in this repository?
 For operational security, abuse resistance, and IP protection.

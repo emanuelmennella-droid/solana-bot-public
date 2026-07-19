@@ -1,4 +1,4 @@
-﻿.PHONY: docs-build docs-serve
+.PHONY: docs-build docs-serve
 
 docs-build:
 	mkdocs build --strict

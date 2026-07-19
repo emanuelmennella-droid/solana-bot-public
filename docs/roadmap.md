@@ -1,4 +1,4 @@
-﻿# Roadmap
+# Roadmap
 
 ## Current Focus
 - Reliability-first operations and measurable performance.

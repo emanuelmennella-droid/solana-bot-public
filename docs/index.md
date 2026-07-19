@@ -1,4 +1,4 @@
-﻿# Public Documentation
+# Public Documentation
 
 This repository contains the public-facing layer of the Solana bot platform.
 

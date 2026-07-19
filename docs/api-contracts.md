@@ -1,4 +1,4 @@
-﻿# Public API Contracts
+# Public API Contracts
 
 ## `GET /access/status`
 **Input**: `user_id`
