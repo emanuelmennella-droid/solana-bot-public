@@ -1,4 +1,4 @@
-﻿# Solana Pump Intelligence Bot (Public Repository)
+# Solana Pump Intelligence Bot (Public Repository)
 
 Public open-core repository for the Solana Telegram product.
 
@@ -33,7 +33,7 @@ Use the bot here: [https://t.me/solanascanning_bot](https://t.me/solanascanning_
 - Session-based wallet linking is used for payment and approval workflows
 - This public repository never stores or requests private keys/seed phrases
 
-## Latest Public Update
+## Latest Public Update (2026-03-19)
 - Reliability hardening documented
 - Safer transaction fetch retry policy
 - Improved holder concentration fallback behavior

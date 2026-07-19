@@ -1,8 +1,8 @@
-﻿# Security Policy
+# Security Policy
 
 ## Reporting
 Do not open public issues for security vulnerabilities.
-Contact: security@your-domain.example
+Report them privately via GitHub Private Vulnerability Reporting: open the repository's **Security** tab and click **Report a vulnerability** (https://github.com/emanuelmennella-droid/solana-bot-public/security/advisories/new).
 
 ## Public Repo Boundaries
 This repository does not include:

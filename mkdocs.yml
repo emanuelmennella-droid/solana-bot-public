@@ -1,6 +1,6 @@
-﻿site_name: Solana Bot Public Docs
+site_name: Solana Bot Public Docs
 site_description: Public architecture, security, and API contract documentation
-repo_url: https://github.com/<ORG_OR_USER>/<REPO_NAME>
+repo_url: https://github.com/emanuelmennella-droid/solana-bot-public
 theme:
   name: material
 nav:

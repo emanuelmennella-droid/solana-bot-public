@@ -1,10 +1,10 @@
-﻿[build-system]
+[build-system]
 requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "solana-bot-public-docs"
-version = "0.1.0"
+version = "0.2.0"
 description = "Public documentation-only repository for Solana bot architecture"
 requires-python = ">=3.11"
 readme = "README.md"
@@ -12,6 +12,6 @@ license = { text = "Apache-2.0" }
 
 [project.optional-dependencies]
 dev = [
-  "mkdocs>=1.6",
-  "mkdocs-material>=9.5",
+  "mkdocs>=1.6,<2",
+  "mkdocs-material>=9.5,<10",
 ]

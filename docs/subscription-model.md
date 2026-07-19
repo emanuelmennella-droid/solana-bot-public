@@ -1,4 +1,4 @@
-﻿# Subscription and Payment Model
+# Subscription and Payment Model
 
 ## Plan
 - 79 USD/month
@@ -14,7 +14,7 @@
 
 ## Access Activation
 - Access is automatically activated after confirmed payment.
-- Access order: `OWNER -> MANUAL_FREE -> PREMIUM_ACTIVE -> DENY`.
+- Access order: `OWNER > MANUAL_FREE > PREMIUM_ACTIVE > DENY`.
 
 ## Free Access
 - Owner and manually authorized users can use the bot for free.
